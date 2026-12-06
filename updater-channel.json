@@ -1,7 +1,7 @@
 {
-  "Version": "3.4.0",
-  "Tag": "updater-v3.4.0",
+  "Sha256": "9464ddbc2f3cb711cf74c1be594b32ee405c9a0b9aae1b5120b32d22af03e310",
+  "Version": "3.4.1",
+  "Size": 86774745,
   "Schema": 1,
-  "Size": 86773163,
-  "Sha256": "abc20a83a0926744a7fb525eca2b3298987665e64785992a66c0b742b714aa12"
+  "Tag": "updater-v3.4.1"
 }
