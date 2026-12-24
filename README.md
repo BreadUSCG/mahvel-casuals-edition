@@ -2,20 +2,23 @@
 
 A community mod for **Ultimate Marvel vs. Capcom 3**. Requires your own Steam installation of the game.
 
-## Download for Windows
+## Windows — install from inside UMVC3 (preview)
 
-**[Download the Windows launcher ZIP](https://github.com/BreadUSCG/mahvel-casuals-edition/releases/download/updater-v3.4.1/UMVC3-Updater.zip)**
+**[Download Mahvel Casuals Edition Public for Windows](https://github.com/BreadUSCG/mahvel-casuals-edition/releases/download/v2026.12.14-public.2/Mahvel-Casuals-Public-Windows.zip)** · 45.3 MiB · No separate launcher EXE or GitHub login required.
 
-1. Install Ultimate Marvel vs. Capcom 3 through Steam.
-2. Download the ZIP above and extract **all** files into a writable folder.
-3. Run **UMVC3-Updater.exe**. Keep its bundled files together.
-4. No GitHub account, sign-in, device code, or repository invitation is needed.
-5. Select the folder containing your installed **umvc3.exe**. Close the game and install the available update.
-6. When installation completes, select **Play**. Use **Check for Updates** for later builds.
+1. Install Ultimate Marvel vs. Capcom 3 through Steam. Use a clean, writable game folder. Close the game first. Keep Beta and other modpacks in separate folders.
+2. In Steam, right-click the game and choose **Manage → Browse local files**.
+3. Extract the ZIP to a temporary folder. Copy **dinput8.dll**, **MahvelUpdateCheck.asi** and the entire **Mahvel** folder next to **umvc3.exe**. Stop if any of those already exist. Do not overwrite an existing loader.
+4. Start the game normally from Steam. Wait for the Public prompt, select **Install now**, then confirm. Allow about 13 GB for the download and 50 GB of free space. The updater closes the game, backs up managed files, installs and verifies Public, then requests a restart. If it does not reopen, launch it from Steam.
+5. Future launches check automatically. Press **F5** while the game is active to check or verify files. Keep your own backup of any modified game files.
 
-The first installation may download many gigabytes. Leave enough storage for downloads and verified backups. Personal game settings and saves are preserved. Windows may ask for administrator permission when updating a protected Steam library.
+This ZIP contains an ASI plugin, loader and runtime. It runs code on your PC and uses Windows PowerShell to open the update window. If the prompt does not appear, press **F5** and check **.umvc3-updater/integrated.log**. Do not weaken Windows security settings. The installer and update checks passed isolated tests. A complete launch and restart through Steam still need confirmation.
 
-**Do not use Enable-Auto-Updates.exe for a fresh installation.** The complete launcher ZIP is the correct starting point.
+Before installing the full mod, remove the three copied items to undo setup. After installation, removing those items alone does not restore the original game.
+
+### Optional Windows launcher
+
+[Existing Windows launcher ZIP](https://github.com/BreadUSCG/mahvel-casuals-edition/releases/download/updater-v3.4.1/UMVC3-Updater.zip) for players who prefer the separate application or already use it. Extract the complete ZIP outside the game folder, open UMVC3-Updater.exe and select the game folder. Choose one installation method.
 
 ## Steam Deck / SteamOS
 
